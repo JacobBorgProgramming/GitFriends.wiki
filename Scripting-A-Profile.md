@@ -3,7 +3,8 @@
 ## Getting the files
 To start making your profile, download the below .zip
 
-[templateProfile.zip](https://github.com/user-attachments/files/19267915/templateProfile.zip)
+[userTemplate.zip](https://github.com/user-attachments/files/19268344/userTemplate.zip)
+
 
 ## Editing the scripts
 This is a platform for developers, so we do not hold your hand. 

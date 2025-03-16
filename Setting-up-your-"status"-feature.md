@@ -8,11 +8,11 @@ Head to your favorite git service with public and static web page features, and 
 
 Once this is down, clone the repo to your device.
 
-## Download and edit your status page
+## Download and edit your status file
 
 Download the below .zip file 
 
-[status.html.zip](https://github.com/user-attachments/files/19268166/status.html.zip)
+[status.js.zip](https://github.com/user-attachments/files/19268343/status.js.zip)
 
 Unzip the file and then move it to the repo directory created in the previous step.
 

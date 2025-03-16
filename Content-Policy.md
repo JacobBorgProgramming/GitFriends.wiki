@@ -6,7 +6,7 @@ No content made illegal by the United States of America or its states may be sha
 
 ## Adult Content
 
-Adult Content, or links to adult content, is not permitted upon GitFriends under any circumstances.
+While persons under the age of 18 are not permitted to use GitFriends, Adult Content, or links to adult content, is not permitted upon GitFriends under any circumstances.
 
 ## Violent Speech/Content
 

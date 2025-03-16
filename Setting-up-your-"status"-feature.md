@@ -22,6 +22,6 @@ Edit your status page as you see fit, and push the repo update to your git servi
 
 Following your git's instructions, make the status page a live webpage
 
-## Embed
+## Connect
 
-Head over to your GitFriends profile files, and add an embed pointing to your status page and then upload to Gitfriends.
+Head over to your GitFriends profile files, and connect the status feature via remote script.
